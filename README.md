@@ -1,51 +1,73 @@
-# Vincent Dominic - Senior Mobile Engineer
+# Vincent Dominic
 
-## Hello, I'm Vincent Dominic 👋
-I'm a Senior Mobile Engineer with 6+ years of experience building scalable Flutter applications across fintech, security, e-commerce, AI, and enterprise platforms. I've led architecture on production apps serving well over 100K users combined, integrated native Android/iOS and Bluetooth SDKs, and shipped systems that hold up under real-world scale. Beyond mobile, I work comfortably across the stack with React, Next.js, and Node.js. My focus is always the same: fast, reliable, maintainable products, and the engineering practices that keep them that way.
+**Senior Mobile Engineer, Flutter.** Abuja, Nigeria (GMT+1). Open to remote contract and full-time work, with overlap for EU and US hours.
 
-### About Me
-- **Education**: First-Class Honours in Mechanical Engineering, Joseph Sarwuan Tarka University, Makurdi
-- **Current Role**: Senior Mobile Engineer at Uniccon Group, leading Flutter architecture and mentoring engineers
-- **Core Focus**: Clean Architecture, native SDK integration, and CI/CD-driven release engineering for production mobile apps
+I build and ship production mobile apps end to end: architecture, native integrations, release pipelines, and the boring reliability work that keeps an app at a 4.8 rating. Six years, mostly Flutter, with native Swift and Kotlin where a bridge is needed, plus React and Node when the product needs a web side.
 
-### Technologies & Tools
-- **Languages**: Dart, TypeScript, JavaScript, Kotlin, Swift, Java
-- **Frameworks**: Flutter, React, Next.js
-- **Architecture**: Clean Architecture, MVVM, Repository Pattern, SOLID, Feature-first Modularization, Dependency Injection
-- **State Management**: Riverpod, Bloc, Provider, GetX
-- **Testing**: Unit, Widget, and Integration Testing (TDD)
-- **Backend & APIs**: REST, Firebase, WebSockets, Node.js, Django, Express.js
-- **Databases**: MongoDB, MySQL, PostgreSQL, Firebase
-- **Cloud & DevOps**: Codemagic, Jenkins, Shorebird, GitHub Actions, GitLab, Docker, AWS, Vercel
-- **Analytics & Monitoring**: Firebase Analytics, Crashlytics, Sentry
+Apps I have architected or led are used by more than 100K people across fintech, family safety, marketplaces and AI products.
+
+## Currently
+
+Building the **AscendX Career** mobile app from the ground up as the sole mobile engineer: accounts with Google and Apple sign-in, a video feed, jobs and applications, an AI career assistant, gig tasks, a wallet with withdrawals, and Paystack plus App Store subscriptions. Flutter, Riverpod, go_router, dio, Firebase, Codemagic, with Gitleaks and Semgrep gating every pull request.
+
+## Selected work
+
+| Product | What I did |
+|---|---|
+| **AscendX Career** | Flutter client built from scratch for Android and iOS: auth, video feed, jobs, AI assistant, wallet, subscriptions. Private repository. |
+| **Trendupp** | Creator economy platform. Architected the mobile app from scratch with Clean Architecture and Riverpod, plus CI/CD and OTA updates. |
+| **OneHaven** | AI parental control and family safety app. Real time location, MDM device controls, native SDK work. |
+| **MarketSpace NG** | Marketplace app with 5,000+ active listings, tuned for performance at scale. |
+| **Guardtrol** | Guard management with facial verification patrol checks, geofencing, and full offline operation. |
+| **FCS Devotional** | Flutter devotional app with 5,000+ users, offline first, plus a quiz game feature. [fcsnigeria.org](https://www.fcsnigeria.org/daily-devotionals/) |
+
+Most of that work is private. Happy to walk through architecture and decisions on a call.
+
+## Open source
+
+- **[Smith](https://github.com/VinsDev/Smith)**: sci-fi inspired mobile UI in Flutter.
+- **[Twgo](https://github.com/VinsDev/Twgo)**: freelance marketplace app with authentication and real time messaging.
+- **[Green-Tech](https://github.com/VinsDev/Green-Tech)**: agricultural e-commerce app.
+- **[Movie-List-App](https://github.com/VinsDev/Movie-List-App)**: [live demo](https://movielistproject.vercel.app), Next.js and TypeScript.
+- **[Jostum Engineering Journal backend](https://github.com/VinsDev/Jostum-Engineering-Journal-Backend)**: Node.js API for an academic journal.
+- **[Travellers-App](https://github.com/VinsDev/Travellers-App)**: Flutter travel assistant with device integrations.
+
+## How I build
+
+- **Architecture:** Clean Architecture, feature first modularisation, MVVM, repository pattern, SOLID, dependency injection.
+- **State:** Riverpod, Bloc, Provider.
+- **Testing:** unit, widget and integration tests, TDD where it pays.
+- **Native:** Swift, Kotlin, platform channels, BLE and Bluetooth SDK integration, MDM.
+- **Release engineering:** Codemagic, GitHub Actions, Jenkins, Shorebird, staged rollouts, hotfix paths.
+- **Security and quality:** Gitleaks, Semgrep, OSV scanning and analyzer checks in CI, plus mobile config audits for debuggable builds and cleartext traffic.
+- **Backend and data:** Node, Express, Django, REST, WebSockets, Firebase, PostgreSQL, MySQL, MongoDB.
+- **Web:** React, Next.js, TypeScript.
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=dart,flutter,ts,js,kotlin,swift,java,react,nextjs,nodejs,django,express,mongodb,mysql,postgres,firebase,docker,aws,vercel,git,github,jenkins" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=dart,flutter,ts,js,kotlin,swift,java,react,nextjs,nodejs,django,express,mongodb,mysql,postgres,firebase,docker,aws,vercel,git,github,jenkins" alt="Tech stack" />
 </p>
 
-### GitHub Stats
+## GitHub
 
 <p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=VinsDev&show_icons=true&theme=tokyonight&hide_border=true" alt="Vincent's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VinsDev&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=VinsDev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VinsDev&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
 </p>
 
 <p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VinsDev&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
+  <img src="https://streak-stats.demolab.com/?user=VinsDev&theme=tokyonight&hide_border=true" alt="Contribution streak" />
 </p>
 
-### Featured Projects
-- **[Trendupp](https://github.com/VinsDev)**: Creator-economy platform with multi-role dashboards, architected from the ground up using Clean Architecture, Riverpod, and automated CI/CD with OTA updates
-- **[OneHaven](https://github.com/VinsDev)**: AI-powered parental control and family safety platform with real-time location monitoring and MDM-based device controls
-- **[MarketSpace NG](https://github.com/VinsDev)**: Production marketplace app supporting 5,000+ active listings, optimized for performance at scale
-- **[FCS Devotional App](https://www.fcsnigeria.org/daily-devotionals/)**: Flutter devotional app with 5,000+ users, offline-first architecture, and a quiz-game feature
-- **[Guardtrol](https://github.com/VinsDev)**: Guard management app with facial-verification patrol checks, geofencing, and full offline-first operation
-- **[Personal Portfolio Website](https://vincentdom.vercel.app)**: Built with Next.js, featuring a modern interface and smooth animations
+Most of my day to day work lives in private company repositories, so the pinned repos are side projects and open source rather than the main body of the work.
 
-### Let's Connect!
-- **Email**: [vinsdev185@gmail.com](mailto:vinsdev185@gmail.com)
-- **LinkedIn**: [Vincent Dominic](https://www.linkedin.com/in/vincent-dominic-277644273)
-- **Portfolio**: [vincentdom.vercel.app](https://vincentdom.vercel.app)
+## Background
 
-### Current Focus
-Contributing to mobile architecture and engineering decisions at Uniccon Group while deepening my work with native SDK integrations, CI/CD, and AI-powered mobile features.
+- **Education:** First Class Honours, Mechanical Engineering, Joseph Sarwuan Tarka University, Makurdi.
+- **Current role:** Senior Mobile Engineer, leading Flutter architecture and mentoring engineers.
+- **Focus:** native SDK integration, release engineering, and AI assisted mobile development with a quality bar.
+
+## Contact
+
+- Email: vinsdev185@gmail.com
+- LinkedIn: https://www.linkedin.com/in/vincent-dominic-277644273
+- Portfolio: https://vincentdom.vercel.app
